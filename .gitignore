@@ -1,0 +1,10 @@
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+
+# training artefacts and downloaded data
+runs/
+*.cache
+dataset/
+*.zip
+content/
